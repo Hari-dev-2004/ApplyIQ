@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/venv/
+server/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Environment files
+.env
+client/.env
+server/.env
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+server/logs/
+
+# Data
+server/data/
+
+# Lock files (optional - keep if you want reproducible builds)
+# package-lock.json
+# bun.lockb
+
+# Exclude all .md files except README.md
+*.md
+!README.md
+!client/README.md
+!server/README.md
